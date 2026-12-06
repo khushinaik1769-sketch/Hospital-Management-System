@@ -1,0 +1,265 @@
+.doctor-rx-page {
+  min-height: 100vh;
+  padding: 32px;
+  background: #f3f6fb;
+  color: #183153;
+  font-family: Inter, Arial, sans-serif;
+}
+
+.doctor-rx-header {
+  margin-bottom: 25px;
+}
+
+.doctor-rx-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 22px;
+  color: #3478f6;
+  font-size: 13px;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.doctor-rx-eyebrow {
+  color: #3478f6;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.doctor-rx-header h1 {
+  margin: 10px 0;
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.doctor-rx-header p,
+.doctor-rx-card-heading p {
+  margin: 0;
+  color: #8091ad;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.doctor-rx-card {
+  max-width: 1050px;
+  margin: 0 auto 24px;
+  padding: 26px;
+  border: 1px solid #e2eaf5;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 5px 20px rgba(34, 66, 110, 0.035);
+}
+
+.doctor-rx-card-heading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 25px;
+}
+
+.doctor-rx-heading-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  flex-shrink: 0;
+  border-radius: 13px;
+  background: #edf4ff;
+  color: #3478f6;
+}
+
+.doctor-rx-card-heading h2 {
+  margin: 0 0 6px;
+  font-size: 18px;
+  font-weight: 750;
+}
+
+.doctor-rx-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.doctor-rx-page label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #405674;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.doctor-rx-page input,
+.doctor-rx-page select,
+.doctor-rx-page textarea {
+  width: 100%;
+  min-width: 0;
+  padding: 12px 13px;
+  border: 1px solid #dfe7f2;
+  border-radius: 10px;
+  outline: none;
+  background: #fff;
+  color: #263d5c;
+  font: inherit;
+  font-size: 13px;
+  box-sizing: border-box;
+}
+
+.doctor-rx-page input:focus,
+.doctor-rx-page select:focus,
+.doctor-rx-page textarea:focus {
+  border-color: #3478f6;
+  box-shadow: 0 0 0 3px rgba(52, 120, 246, 0.1);
+}
+
+.doctor-rx-medicine-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 28px 0 15px;
+}
+
+.doctor-rx-medicine-heading h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.doctor-rx-medicine-heading button,
+.doctor-rx-save {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 14px;
+  border: 0;
+  border-radius: 10px;
+  background: #3478f6;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.doctor-rx-medicine {
+  margin-bottom: 16px;
+  padding: 18px;
+  border: 1px solid #e5ebf5;
+  border-radius: 13px;
+  background: #fbfcff;
+}
+
+.doctor-rx-medicine-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 17px;
+  color: #263d5c;
+  font-size: 13px;
+}
+
+.doctor-rx-remove {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 35px;
+  height: 35px;
+  border: 1px solid #f2dada;
+  border-radius: 9px;
+  background: #fff;
+  color: #c43d3d;
+  cursor: pointer;
+}
+
+.doctor-rx-remove:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.doctor-rx-full-width {
+  grid-column: 1 / -1;
+}
+
+.doctor-rx-notes {
+  margin-top: 22px;
+}
+
+.doctor-rx-page textarea {
+  resize: vertical;
+}
+
+.doctor-rx-message {
+  margin: 17px 0;
+  color: #2866db;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.doctor-rx-save {
+  margin-top: 22px;
+  padding: 13px 18px;
+}
+
+.doctor-rx-empty {
+  padding: 24px 12px;
+  color: #8091ad;
+  font-size: 13px;
+  text-align: center;
+}
+
+.doctor-rx-history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.doctor-rx-history-item {
+  padding: 17px;
+  border: 1px solid #e5ebf5;
+  border-radius: 12px;
+  overflow-wrap: anywhere;
+}
+
+.doctor-rx-history-item h3 {
+  margin: 0 0 9px;
+  font-size: 15px;
+}
+
+.doctor-rx-history-item p {
+  margin: 5px 0;
+  color: #607490;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.doctor-rx-history-item span {
+  display: block;
+  margin-top: 10px;
+  color: #8a9bb5;
+  font-size: 11px;
+}
+
+@media (max-width: 650px) {
+  .doctor-rx-page {
+    padding: 18px 12px;
+  }
+
+  .doctor-rx-card {
+    padding: 18px 14px;
+  }
+
+  .doctor-rx-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .doctor-rx-full-width {
+    grid-column: auto;
+  }
+
+  .doctor-rx-header h1 {
+    font-size: 25px;
+  }
+}

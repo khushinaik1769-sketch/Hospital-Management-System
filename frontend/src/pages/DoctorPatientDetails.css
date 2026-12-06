@@ -1,0 +1,270 @@
+
+.doctor-detail-page {
+  min-height: 100vh;
+  padding: 30px;
+  background: #f4f7fc;
+  color: #1c2b45;
+  font-family: Inter, Arial, sans-serif;
+}
+
+.doctor-detail-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.doctor-detail-header h1 {
+  margin: 8px 0;
+  font-size: 29px;
+}
+
+.doctor-detail-header p {
+  color: #8190a8;
+  margin: 0;
+}
+
+.doctor-detail-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #3478f6;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.doctor-detail-header button,
+.doctor-detail-message button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 15px;
+  border: 1px solid #dfe7f2;
+  border-radius: 9px;
+  background: white;
+  color: #3478f6;
+  cursor: pointer;
+}
+
+.doctor-detail-profile,
+.doctor-detail-card {
+  background: white;
+  border: 1px solid #e5ebf5;
+  border-radius: 15px;
+  padding: 24px;
+  margin-bottom: 22px;
+}
+
+.doctor-detail-profile {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.doctor-detail-avatar {
+  display: grid;
+  place-items: center;
+  width: 72px;
+  height: 72px;
+  border-radius: 18px;
+  background: #eaf1ff;
+  color: #3478f6;
+  font-size: 29px;
+  font-weight: 700;
+}
+
+.doctor-detail-profile-info h2 {
+  margin: 0 0 8px;
+}
+
+.doctor-detail-profile-info p {
+  margin: 0 0 12px;
+  color: #8190a8;
+}
+
+.doctor-detail-badge {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 20px;
+  background: #eaf7f0;
+  color: #168457;
+  font-size: 12px;
+}
+
+.doctor-detail-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.doctor-detail-card-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 22px;
+  color: #3478f6;
+}
+
+.doctor-detail-card-title h3 {
+  margin: 0;
+  color: #1c2b45;
+  font-size: 18px;
+}
+
+.doctor-detail-info-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 21px;
+  color: #3478f6;
+}
+
+.doctor-detail-info-row:last-child {
+  margin-bottom: 0;
+}
+
+.doctor-detail-info-row div {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+}
+
+.doctor-detail-info-row span {
+  color: #8190a8;
+  font-size: 13px;
+}
+
+.doctor-detail-info-row strong {
+  color: #34445e;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.doctor-detail-medical-history {
+  padding: 16px;
+  border-radius: 10px;
+  background: #f6f8fc;
+  color: #52647e;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.doctor-detail-medical-history p {
+  margin: 0;
+}
+
+.doctor-detail-medical-history ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.doctor-detail-note {
+  color: #8190a8;
+  font-size: 12px;
+  line-height: 1.6;
+  margin: 14px 0 0;
+}
+
+.doctor-detail-appointments {
+  margin-top: 0;
+}
+
+.doctor-detail-card-title > span {
+  margin-left: auto;
+  background: #eaf1ff;
+  color: #3478f6;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+.doctor-detail-table-wrap {
+  overflow-x: auto;
+}
+
+.doctor-detail-table-wrap table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.doctor-detail-table-wrap th,
+.doctor-detail-table-wrap td {
+  padding: 14px 12px;
+  border-bottom: 1px solid #edf1f7;
+  font-size: 13px;
+}
+
+.doctor-detail-table-wrap th {
+  background: #f8faff;
+  color: #65758e;
+  font-weight: 600;
+}
+
+.doctor-detail-table-wrap td {
+  color: #34445e;
+}
+
+.doctor-detail-table-wrap td svg {
+  vertical-align: middle;
+  margin-right: 5px;
+}
+
+.doctor-detail-table-wrap a {
+  color: #3478f6;
+  text-decoration: none;
+}
+
+.doctor-detail-status {
+  display: inline-block;
+  padding: 5px 9px;
+  border-radius: 20px;
+  background: #f0f3f8;
+  color: #64748b;
+  text-transform: capitalize;
+}
+
+.doctor-detail-status.completed {
+  background: #e7f8ef;
+  color: #168457;
+}
+
+.doctor-detail-status.confirmed {
+  background: #eaf1ff;
+  color: #3478f6;
+}
+
+.doctor-detail-status.cancelled {
+  background: #ffeded;
+  color: #d04444;
+}
+
+.doctor-detail-message {
+  padding: 40px 20px;
+  text-align: center;
+  color: #65758e;
+}
+
+@media (max-width: 800px) {
+  .doctor-detail-page {
+    padding: 18px;
+  }
+
+  .doctor-detail-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .doctor-detail-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .doctor-detail-profile,
+  .doctor-detail-card {
+    padding: 17px;
+  }
+}

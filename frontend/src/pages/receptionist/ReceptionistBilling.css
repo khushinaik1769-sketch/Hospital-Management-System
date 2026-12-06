@@ -1,0 +1,255 @@
+
+.receptionist-billing-page {
+  min-height: calc(100vh - 75px);
+  padding: 28px;
+  background: #f7f9fc;
+}
+
+.billing-heading {
+  margin-bottom: 24px;
+}
+
+.billing-heading h1 {
+  margin: 0 0 7px;
+  color: #172033;
+  font-size: 27px;
+}
+
+.billing-heading p {
+  margin: 0;
+  color: #778197;
+  font-size: 14px;
+}
+
+.billing-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 17px;
+  margin-bottom: 24px;
+}
+
+.billing-stat-card {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(20, 35, 60, 0.05);
+}
+
+.billing-stat-icon {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  border-radius: 11px;
+}
+
+.billing-stat-icon.blue {
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.billing-stat-icon.green {
+  background: #e8f8ef;
+  color: #16834a;
+}
+
+.billing-stat-icon.orange {
+  background: #fff7e6;
+  color: #d97706;
+}
+
+.billing-stat-icon.purple {
+  background: #f3e8ff;
+  color: #9333ea;
+}
+
+.billing-stat-card span {
+  color: #778197;
+  font-size: 12px;
+}
+
+.billing-stat-card h2 {
+  margin: 5px 0 0;
+  color: #172033;
+  font-size: 21px;
+}
+
+.billing-table-card {
+  padding: 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(20, 35, 60, 0.05);
+}
+
+.billing-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.billing-search {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: 100%;
+  max-width: 390px;
+  padding: 0 12px;
+  border: 1px solid #e0e5ed;
+  border-radius: 8px;
+  color: #8290a5;
+}
+
+.billing-search input {
+  width: 100%;
+  padding: 12px 0;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+.billing-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.billing-actions select {
+  padding: 11px;
+  border: 1px solid #e0e5ed;
+  border-radius: 8px;
+  background: white;
+  color: #344054;
+}
+
+.billing-refresh-btn {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 10px 13px;
+  border: 1px solid #e0e5ed;
+  border-radius: 8px;
+  background: white;
+  color: #344054;
+  cursor: pointer;
+}
+
+.billing-refresh-btn:hover {
+  border-color: #2563eb;
+  color: #2563eb;
+}
+
+.billing-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.billing-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.billing-table th {
+  padding: 14px;
+  background: #f8fafc;
+  color: #667085;
+  font-size: 12px;
+}
+
+.billing-table td {
+  padding: 15px 14px;
+  border-bottom: 1px solid #edf0f4;
+  color: #475467;
+  font-size: 13px;
+}
+
+.billing-table td strong {
+  color: #172033;
+}
+
+.billing-status {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.billing-paid {
+  background: #e8f8ef;
+  color: #16834a;
+}
+
+.billing-pending {
+  background: #fff7e6;
+  color: #b7791f;
+}
+
+.billing-view-btn {
+  display: grid;
+  place-items: center;
+  width: 35px;
+  height: 35px;
+  border: 1px solid #e0e5ed;
+  border-radius: 8px;
+  background: white;
+  color: #475467;
+  cursor: pointer;
+}
+
+.billing-view-btn:hover {
+  border-color: #2563eb;
+  color: #2563eb;
+}
+
+.billing-message {
+  padding: 40px;
+  text-align: center;
+  color: #778197;
+}
+
+.billing-footer {
+  padding-top: 16px;
+  color: #778197;
+  font-size: 12px;
+}
+
+@media (max-width: 1100px) {
+  .billing-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .receptionist-billing-page {
+    padding: 16px;
+  }
+
+  .billing-stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .billing-toolbar {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .billing-search {
+    max-width: none;
+  }
+
+  .billing-actions {
+    flex-wrap: wrap;
+  }
+
+  .billing-table-card {
+    padding: 12px;
+  }
+}

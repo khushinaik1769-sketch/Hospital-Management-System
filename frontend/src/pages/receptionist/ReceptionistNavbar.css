@@ -1,0 +1,233 @@
+
+.receptionist-navbar {
+  width: 100%;
+  min-height: 85px;
+  padding: 15px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  background: #ffffff;
+  border-bottom: 1px solid #e9edf3;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  position: relative;
+  z-index: 20;
+}
+
+.receptionist-navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.receptionist-navbar-title h2 {
+  margin: 0;
+  font-size: 19px;
+  color: #172033;
+}
+
+.receptionist-navbar-title p {
+  margin: 5px 0 0;
+  font-size: 12px;
+  color: #929bad;
+}
+
+.receptionist-mobile-menu {
+  display: none;
+  border: none;
+  background: transparent;
+  color: #344054;
+  cursor: pointer;
+}
+
+.receptionist-navbar-search {
+  width: 330px;
+  max-width: 35%;
+  height: 44px;
+  padding: 0 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #f5f7fb;
+  border: 1px solid #e7ebf2;
+  border-radius: 10px;
+  color: #929bad;
+}
+
+.receptionist-navbar-search input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #344054;
+  font-size: 13px;
+}
+
+.receptionist-navbar-search button {
+  padding: 7px 12px;
+  border: none;
+  border-radius: 7px;
+  background: #2563eb;
+  color: white;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.receptionist-navbar-search button:hover {
+  background: #1d4ed8;
+}
+
+.receptionist-navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.receptionist-notification-btn {
+  width: 42px;
+  height: 42px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f5f7fb;
+  border: none;
+  border-radius: 11px;
+  color: #596579;
+  cursor: pointer;
+}
+
+.receptionist-notification-btn:hover {
+  background: #eaf1ff;
+  color: #2563eb;
+}
+
+.receptionist-notification-dot {
+  position: absolute;
+  top: 8px;
+  right: 9px;
+  width: 8px;
+  height: 8px;
+  background: #ef4444;
+  border: 2px solid white;
+  border-radius: 50%;
+}
+
+.receptionist-profile-wrapper {
+  position: relative;
+}
+
+.receptionist-profile-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 5px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: #596579;
+}
+
+.receptionist-avatar {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eaf1ff;
+  color: #2563eb;
+  border-radius: 50%;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.receptionist-profile-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+
+.receptionist-profile-info strong {
+  color: #344054;
+  font-size: 13px;
+}
+
+.receptionist-profile-info span {
+  color: #929bad;
+  font-size: 11px;
+}
+
+.receptionist-profile-dropdown {
+  position: absolute;
+  top: calc(100% + 12px);
+  right: 0;
+  width: 190px;
+  padding: 8px;
+  background: #ffffff;
+  border: 1px solid #e8edf4;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+  z-index: 100;
+}
+
+.receptionist-profile-dropdown button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px;
+  background: transparent;
+  border: none;
+  border-radius: 8px;
+  color: #475467;
+  font-size: 13px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.receptionist-profile-dropdown button:hover {
+  background: #f1f5ff;
+  color: #2563eb;
+}
+
+.receptionist-profile-dropdown .receptionist-dropdown-logout {
+  color: #e11d48;
+}
+
+@media (max-width: 900px) {
+  .receptionist-navbar {
+    padding: 14px 18px;
+    flex-wrap: wrap;
+  }
+
+  .receptionist-navbar-search {
+    order: 3;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .receptionist-navbar-right {
+    margin-left: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .receptionist-mobile-menu {
+    display: flex;
+  }
+
+  .receptionist-navbar-title h2 {
+    font-size: 16px;
+  }
+
+  .receptionist-profile-info {
+    display: none;
+  }
+
+  .receptionist-navbar-right {
+    gap: 10px;
+  }
+}

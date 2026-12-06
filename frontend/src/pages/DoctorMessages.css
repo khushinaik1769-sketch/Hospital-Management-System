@@ -1,0 +1,264 @@
+.doctor-messages-page {
+  min-height: 100vh;
+  padding: 30px;
+  background: #f3f6fb;
+  color: #183153;
+  font-family: Inter, Arial, sans-serif;
+}
+
+.doctor-messages-header {
+  margin-bottom: 25px;
+}
+
+.doctor-messages-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+  color: #3478f6;
+  font-size: 13px;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.doctor-messages-header h1 {
+  margin: 0 0 8px;
+  font-size: 30px;
+}
+
+.doctor-messages-header > p {
+  margin: 0;
+  color: #8091ad;
+  font-size: 13px;
+}
+
+.doctor-messages-layout {
+  display: grid;
+  grid-template-columns: 300px minmax(0, 1fr);
+  min-height: 520px;
+  overflow: hidden;
+  border: 1px solid #e2eaf5;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 5px 20px rgba(34, 66, 110, 0.04);
+}
+
+.doctor-conversation-panel {
+  border-right: 1px solid #e8eef7;
+}
+
+.doctor-conversation-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 22px;
+  color: #3478f6;
+}
+
+.doctor-conversation-title h2 {
+  margin: 0;
+  color: #183153;
+  font-size: 16px;
+}
+
+.doctor-message-search {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 0 15px 15px;
+  padding: 11px;
+  border: 1px solid #e5ebf5;
+  border-radius: 10px;
+  color: #8091ad;
+}
+
+.doctor-message-search input,
+.doctor-chat-form input {
+  width: 100%;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #183153;
+  font: inherit;
+  font-size: 12px;
+}
+
+.doctor-conversation-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.doctor-conversation-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px;
+  border: 0;
+  border-left: 3px solid transparent;
+  background: #fff;
+  text-align: left;
+  cursor: pointer;
+}
+
+.doctor-conversation-item:hover,
+.doctor-conversation-item.selected {
+  border-left-color: #3478f6;
+  background: #f2f6ff;
+}
+
+.doctor-conversation-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #eaf1ff;
+  color: #3478f6;
+}
+
+.doctor-conversation-info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.doctor-conversation-info strong {
+  color: #263d5c;
+  font-size: 12px;
+}
+
+.doctor-conversation-info small {
+  color: #8091ad;
+  font-size: 11px;
+}
+
+.doctor-chat-panel {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.doctor-chat-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 20px;
+  border-bottom: 1px solid #e8eef7;
+}
+
+.doctor-chat-header h2 {
+  margin: 0 0 5px;
+  font-size: 15px;
+}
+
+.doctor-chat-header p {
+  margin: 0;
+  color: #8091ad;
+  font-size: 11px;
+}
+
+.doctor-chat-messages {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 22px;
+}
+
+.doctor-chat-message {
+  max-width: min(80%, 420px);
+  padding: 12px 14px;
+  border-radius: 13px;
+  overflow-wrap: anywhere;
+}
+
+.doctor-chat-message.received {
+  border: 1px solid #e5ebf5;
+  background: #f7f9fd;
+}
+
+.doctor-chat-message.sent {
+  align-self: flex-end;
+  background: #3478f6;
+  color: #fff;
+}
+
+.doctor-chat-message p {
+  margin: 0 0 7px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.doctor-chat-message time {
+  display: block;
+  font-size: 10px;
+  opacity: 0.75;
+  text-align: right;
+}
+
+.doctor-chat-form {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 15px;
+  padding: 10px;
+  border: 1px solid #e2eaf5;
+  border-radius: 13px;
+}
+
+.doctor-chat-form button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  border: 0;
+  border-radius: 10px;
+  background: #3478f6;
+  color: #fff;
+  cursor: pointer;
+}
+
+.doctor-chat-form button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.doctor-messages-empty {
+  padding: 25px;
+  color: #8091ad;
+  font-size: 13px;
+  text-align: center;
+}
+
+.doctor-messages-notice {
+  margin: 14px 0;
+  color: #8091ad;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+@media (max-width: 700px) {
+  .doctor-messages-page {
+    padding: 18px 12px;
+  }
+
+  .doctor-messages-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .doctor-conversation-panel {
+    border-right: 0;
+    border-bottom: 1px solid #e8eef7;
+  }
+
+  .doctor-chat-panel {
+    min-height: 350px;
+  }
+}

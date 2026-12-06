@@ -1,0 +1,294 @@
+.doctor-help-page {
+  min-height: 100vh;
+  padding: 30px;
+  background: #f3f6fb;
+  color: #183153;
+  font-family: Inter, Arial, sans-serif;
+}
+
+.doctor-help-header {
+  position: relative;
+  padding: 10px 0 30px;
+  text-align: center;
+}
+
+.doctor-help-back {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+  margin-bottom: 25px;
+  color: #3478f6;
+  font-size: 13px;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.doctor-help-title-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 58px;
+  height: 58px;
+  margin: 0 auto 15px;
+  border-radius: 17px;
+  background: #e8f0ff;
+  color: #3478f6;
+}
+
+.doctor-help-header h1 {
+  margin: 0 0 10px;
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.doctor-help-header > p {
+  margin: 0;
+  color: #8091ad;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.doctor-help-search {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: min(520px, 100%);
+  margin: 24px auto 0;
+  padding: 14px 16px;
+  border: 1px solid #e0e8f4;
+  border-radius: 13px;
+  background: #fff;
+  color: #8091ad;
+  box-sizing: border-box;
+}
+
+.doctor-help-search input {
+  width: 100%;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #183153;
+  font: inherit;
+  font-size: 13px;
+}
+
+.doctor-help-section {
+  max-width: 1050px;
+  margin: 0 auto 25px;
+}
+
+.doctor-help-section-heading {
+  margin-bottom: 17px;
+}
+
+.doctor-help-section-heading h2 {
+  margin: 0 0 7px;
+  font-size: 19px;
+  font-weight: 750;
+}
+
+.doctor-help-section-heading p {
+  margin: 0;
+  color: #8091ad;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.doctor-help-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.doctor-help-link-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+  padding: 19px;
+  border: 1px solid #e2eaf5;
+  border-radius: 14px;
+  background: #fff;
+  text-decoration: none;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.doctor-help-link-card:hover {
+  transform: translateY(-2px);
+  border-color: #b9d0ff;
+}
+
+.doctor-help-link-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  flex-shrink: 0;
+  border-radius: 12px;
+  background: #edf4ff;
+  color: #3478f6;
+}
+
+.doctor-help-link-card h3 {
+  margin: 0 0 6px;
+  color: #263d5c;
+  font-size: 14px;
+}
+
+.doctor-help-link-card p {
+  margin: 0;
+  color: #8091ad;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.doctor-help-faqs {
+  overflow: hidden;
+  border: 1px solid #e2eaf5;
+  border-radius: 14px;
+  background: #fff;
+}
+
+.doctor-help-faq + .doctor-help-faq {
+  border-top: 1px solid #edf1f7;
+}
+
+.doctor-help-faq > button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  width: 100%;
+  padding: 19px;
+  border: 0;
+  background: #fff;
+  color: #263d5c;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 650;
+  text-align: left;
+  cursor: pointer;
+}
+
+.doctor-help-faq > button:hover {
+  background: #f8faff;
+}
+
+.doctor-help-faq > button svg {
+  flex-shrink: 0;
+  color: #8091ad;
+  transition: transform 0.2s;
+}
+
+.doctor-help-faq > button svg.expanded {
+  transform: rotate(180deg);
+}
+
+.doctor-help-answer {
+  margin: 0;
+  padding: 0 19px 19px;
+  color: #70839f;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.doctor-help-empty {
+  padding: 30px;
+  border: 1px solid #e2eaf5;
+  border-radius: 14px;
+  background: #fff;
+  color: #8091ad;
+  font-size: 13px;
+  text-align: center;
+}
+
+.doctor-help-contact {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  max-width: 1010px;
+  margin: 0 auto;
+  padding: 22px;
+  border: 1px solid #dce8ff;
+  border-radius: 15px;
+  background: #edf4ff;
+}
+
+.doctor-help-contact-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  border-radius: 13px;
+  background: #fff;
+  color: #3478f6;
+}
+
+.doctor-help-contact > div:nth-child(2) {
+  flex: 1;
+  min-width: 0;
+}
+
+.doctor-help-contact h2 {
+  margin: 0 0 7px;
+  font-size: 15px;
+}
+
+.doctor-help-contact p {
+  margin: 0;
+  color: #70839f;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.doctor-help-contact a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex-shrink: 0;
+  padding: 11px 14px;
+  border-radius: 10px;
+  background: #3478f6;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.doctor-help-note {
+  max-width: 1050px;
+  margin: 18px auto;
+  color: #8091ad;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+@media (max-width: 650px) {
+  .doctor-help-page {
+    padding: 18px 12px;
+  }
+
+  .doctor-help-header h1 {
+    font-size: 25px;
+  }
+
+  .doctor-help-links {
+    grid-template-columns: 1fr;
+  }
+
+  .doctor-help-contact {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .doctor-help-contact a {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}

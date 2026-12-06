@@ -1,0 +1,283 @@
+
+.doctor-patients-page {
+  min-height: 100vh;
+  padding: 30px;
+  background: #f4f7fc;
+  color: #1c2b45;
+  font-family: Inter, Arial, sans-serif;
+}
+
+.doctor-patients-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 25px;
+}
+
+.doctor-patients-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 14px;
+  color: #3478f6;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.doctor-patients-header h1 {
+  margin: 0 0 7px;
+  font-size: 30px;
+}
+
+.doctor-patients-header p {
+  margin: 0;
+  color: #8190a8;
+}
+
+.doctor-patients-refresh {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 16px;
+  border: 1px solid #dfe7f2;
+  border-radius: 10px;
+  background: white;
+  color: #3478f6;
+  cursor: pointer;
+}
+
+.doctor-patients-summary {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 22px;
+  margin-bottom: 24px;
+  border: 1px solid #e5ebf5;
+  border-radius: 15px;
+  background: white;
+}
+
+.doctor-patients-summary-icon,
+.doctor-patient-avatar {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  background: #eaf1ff;
+  color: #3478f6;
+}
+
+.doctor-patients-summary span {
+  display: block;
+  margin-bottom: 5px;
+  color: #8190a8;
+  font-size: 14px;
+}
+
+.doctor-patients-summary strong {
+  font-size: 28px;
+}
+
+.doctor-patients-panel {
+  padding: 24px;
+  border: 1px solid #e5ebf5;
+  border-radius: 15px;
+  background: white;
+}
+
+.doctor-patients-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.doctor-patients-toolbar h2 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.doctor-patients-search {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: min(100%, 350px);
+  padding: 12px 14px;
+  border: 1px solid #e2e8f2;
+  border-radius: 10px;
+  color: #8190a8;
+}
+
+.doctor-patients-search input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #1c2b45;
+  font-size: 13px;
+}
+
+.doctor-patients-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.doctor-patient-card {
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid #e5ebf5;
+  border-radius: 13px;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.doctor-patient-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px #1b365d0d;
+}
+
+.doctor-patient-card-top {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding-bottom: 17px;
+  border-bottom: 1px solid #edf1f7;
+}
+
+.doctor-patient-identity {
+  min-width: 0;
+}
+
+.doctor-patient-identity h3 {
+  overflow-wrap: anywhere;
+  margin: 0 0 6px;
+  font-size: 16px;
+}
+
+.doctor-patient-identity span {
+  color: #8190a8;
+  font-size: 13px;
+}
+
+.doctor-patient-info {
+  display: grid;
+  gap: 12px;
+  padding: 17px 0;
+}
+
+.doctor-patient-info p {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  overflow-wrap: anywhere;
+  margin: 0;
+  color: #65758e;
+  font-size: 13px;
+}
+
+.doctor-patient-info svg {
+  flex-shrink: 0;
+  color: #3478f6;
+}
+
+.doctor-patient-history {
+  padding: 14px;
+  border-radius: 10px;
+  background: #f6f8fc;
+}
+
+.doctor-patient-history strong {
+  font-size: 13px;
+}
+
+.doctor-patient-history p {
+  margin: 8px 0 0;
+  color: #65758e;
+  font-size: 13px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.doctor-patient-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 18px;
+}
+
+.doctor-patient-card-actions a {
+  color: #3478f6;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.doctor-patient-card-actions a:hover {
+  text-decoration: underline;
+}
+
+.doctor-patients-empty,
+.doctor-patients-message {
+  padding: 45px 15px;
+  text-align: center;
+  color: #8190a8;
+}
+
+.doctor-patients-empty svg {
+  color: #9aabc3;
+}
+
+.doctor-patients-empty h3 {
+  color: #263954;
+}
+
+.doctor-patients-empty p {
+  max-width: 440px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.doctor-patients-message button {
+  padding: 9px 15px;
+  border: none;
+  border-radius: 8px;
+  background: #3478f6;
+  color: white;
+  cursor: pointer;
+}
+
+@media (max-width: 800px) {
+  .doctor-patients-page {
+    padding: 18px;
+  }
+
+  .doctor-patients-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .doctor-patients-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .doctor-patients-panel {
+    padding: 16px;
+  }
+
+  .doctor-patients-toolbar {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .doctor-patients-search {
+    box-sizing: border-box;
+    width: 100%;
+  }
+}

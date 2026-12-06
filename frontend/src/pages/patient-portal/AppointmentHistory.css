@@ -1,0 +1,24 @@
+.history-status-badge.scheduled {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.history-status-badge.confirmed {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.history-status-badge.completed {
+  background: #d1fae5;
+  color: #047857;
+}
+
+.history-status-badge.cancelled {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.history-status-badge.other {
+  background: #f3f4f6;
+  color: #374151;
+}

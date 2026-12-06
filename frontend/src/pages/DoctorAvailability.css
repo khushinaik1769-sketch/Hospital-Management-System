@@ -1,0 +1,233 @@
+
+.doctor-availability-page {
+  min-height: 100vh;
+  padding: 32px;
+  background: #f5f7fb;
+  color: #202b3c;
+  font-family: Inter, Arial, sans-serif;
+}
+
+.availability-header,
+.availability-form {
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.availability-header {
+  margin-bottom: 25px;
+}
+
+.availability-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 25px;
+  color: #52637a;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.availability-title {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.availability-title-icon {
+  display: grid;
+  place-items: center;
+  width: 58px;
+  height: 58px;
+  border-radius: 14px;
+  background: #eaf1ff;
+  color: #2563eb;
+}
+
+.availability-title h1 {
+  margin: 0 0 7px;
+  font-size: 29px;
+}
+
+.availability-title p {
+  margin: 0;
+  color: #758196;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.availability-card {
+  margin-bottom: 20px;
+  padding: 25px;
+  border: 1px solid #e8edf4;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 4px 16px rgba(30, 48, 80, 0.035);
+}
+
+.availability-section-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 23px;
+  color: #2563eb;
+}
+
+.availability-section-title h2 {
+  margin: 0 0 6px;
+  color: #202b3c;
+  font-size: 17px;
+}
+
+.availability-section-title p {
+  margin: 0;
+  color: #758196;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.availability-days {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.availability-day {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 14px 7px;
+  border: 1px solid #dce3ed;
+  border-radius: 10px;
+  color: #52637a;
+  cursor: pointer;
+}
+
+.availability-day.selected {
+  border-color: #2563eb;
+  background: #edf3ff;
+  color: #2457bc;
+  font-weight: 700;
+}
+
+.availability-day input {
+  width: 16px;
+  height: 16px;
+  accent-color: #2563eb;
+}
+
+.availability-fields {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.availability-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.availability-field label {
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.availability-field input,
+.availability-field select {
+  width: 100%;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid #dce3ed;
+  border-radius: 9px;
+  background: #fff;
+  color: #263348;
+  font-size: 14px;
+  outline: none;
+}
+
+.availability-field input:focus,
+.availability-field select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.availability-error {
+  margin-bottom: 15px;
+  padding: 13px 15px;
+  border: 1px solid #fecaca;
+  border-radius: 9px;
+  background: #fef2f2;
+  color: #b91c1c;
+  font-size: 14px;
+}
+
+.availability-footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 15px;
+  flex-wrap: wrap;
+  padding-bottom: 30px;
+}
+
+.availability-success {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #15803d;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.availability-save-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 13px 20px;
+  border: none;
+  border-radius: 9px;
+  background: #2563eb;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.availability-save-button:hover {
+  background: #1d4ed8;
+}
+
+@media (max-width: 760px) {
+  .doctor-availability-page {
+    padding: 20px 14px;
+  }
+
+  .availability-days {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .availability-fields {
+    grid-template-columns: 1fr;
+  }
+
+  .availability-card {
+    padding: 18px;
+  }
+
+  .availability-title h1 {
+    font-size: 24px;
+  }
+
+  .availability-footer {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .availability-save-button {
+    width: 100%;
+  }
+}

@@ -1,0 +1,251 @@
+
+import { useEffect, useState } from "react";
+import { Link, useNavigate } from "react-router-dom";
+import {
+  getPatients,
+  getDoctors,
+  createAppointment,
+} from "../../services/api";
+
+export default function AddAppointment() {
+  const [patients, setPatients] = useState([]);
+  const [doctors, setDoctors] = useState([]);
+  const [form, setForm] = useState({
+    patient: "",
+    doctor: "",
+    appointmentDate: "",
+    appointmentTime: "",
+    reason: "",
+    notes: "",
+    status: "Scheduled",
+  });
+
+  const [loading, setLoading] = useState(false);
+  const [error, setError] = useState("");
+  const navigate = useNavigate();
+
+  useEffect(() => {
+    const loadOptions = async () => {
+      try {
+        const [patientResponse, doctorResponse] =
+          await Promise.all([getPatients(), getDoctors()]);
+
+        const patientResult = patientResponse.data;
+        const doctorResult = doctorResponse.data;
+
+        setPatients(
+          Array.isArray(patientResult)
+            ? patientResult
+            : patientResult.data || []
+        );
+
+        setDoctors(
+          Array.isArray(doctorResult)
+            ? doctorResult
+            : doctorResult.data || []
+        );
+      } catch (err) {
+        setError(
+          err.response?.data?.message ||
+          "Patient आणि Doctor list load झाली नाही."
+        );
+      }
+    };
+
+    loadOptions();
+  }, []);
+
+  const handleChange = (event) => {
+    setForm((previous) => ({
+      ...previous,
+      [event.target.name]: event.target.value,
+    }));
+  };
+
+  const handleSubmit = async (event) => {
+    event.preventDefault();
+    setError("");
+
+    if (!form.patient || !form.doctor) {
+      setError("Patient आणि Doctor निवडणे आवश्यक आहे.");
+      return;
+    }
+
+    try {
+      setLoading(true);
+      await createAppointment(form);
+      alert("Appointment created successfully!");
+      navigate("/appointments");
+    } catch (err) {
+      setError(
+        err.response?.data?.message ||
+        "Appointment create करता आला नाही."
+      );
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  const inputStyle = {
+    width: "100%",
+    padding: "11px",
+    border: "1px solid #cbd5e1",
+    borderRadius: "8px",
+    boxSizing: "border-box",
+    marginTop: "6px",
+  };
+
+  return (
+    <div
+      style={{
+        maxWidth: "850px",
+        margin: "24px auto",
+        padding: "24px",
+        color: "#1e293b",
+      }}
+    >
+      <h1>Add Appointment</h1>
+
+      {error && (
+        <p style={{ color: "#dc2626" }}>{error}</p>
+      )}
+
+      <form onSubmit={handleSubmit}>
+        <div
+          style={{
+            display: "grid",
+            gridTemplateColumns: "repeat(auto-fit, minmax(230px, 1fr))",
+            gap: "18px",
+          }}
+        >
+          <label>
+            Patient *
+            <select
+              style={inputStyle}
+              name="patient"
+              value={form.patient}
+              onChange={handleChange}
+              required
+            >
+              <option value="">Select Patient</option>
+              {patients.map((patient) => (
+                <option key={patient._id} value={patient._id}>
+                  {patient.firstName} {patient.lastName}
+                </option>
+              ))}
+            </select>
+          </label>
+
+          <label>
+            Doctor *
+            <select
+              style={inputStyle}
+              name="doctor"
+              value={form.doctor}
+              onChange={handleChange}
+              required
+            >
+              <option value="">Select Doctor</option>
+              {doctors.map((doctor) => (
+                <option key={doctor._id} value={doctor._id}>
+                  Dr. {doctor.firstName} {doctor.lastName}
+                  {" — "}{doctor.specialization}
+                </option>
+              ))}
+            </select>
+          </label>
+
+          <label>
+            Appointment Date *
+            <input
+              style={inputStyle}
+              type="date"
+              name="appointmentDate"
+              value={form.appointmentDate}
+              onChange={handleChange}
+              min={new Date().toLocaleDateString("en-CA")}
+              required
+            />
+          </label>
+
+          <label>
+            Appointment Time *
+            <input
+              style={inputStyle}
+              type="time"
+              name="appointmentTime"
+              value={form.appointmentTime}
+              onChange={handleChange}
+              required
+            />
+          </label>
+
+          <label>
+            Status
+            <select
+              style={inputStyle}
+              name="status"
+              value={form.status}
+              onChange={handleChange}
+            >
+              {[
+                "Scheduled",
+                "Confirmed",
+                "Completed",
+                "Cancelled",
+              ].map((status) => (
+                <option key={status} value={status}>
+                  {status}
+                </option>
+              ))}
+            </select>
+          </label>
+
+          <label>
+            Reason
+            <input
+              style={inputStyle}
+              name="reason"
+              value={form.reason}
+              onChange={handleChange}
+              placeholder="Reason for visit"
+            />
+          </label>
+
+          <label style={{ gridColumn: "1 / -1" }}>
+            Notes
+            <textarea
+              style={inputStyle}
+              name="notes"
+              value={form.notes}
+              onChange={handleChange}
+              rows={3}
+              placeholder="Additional notes"
+            />
+          </label>
+        </div>
+
+        <div style={{ display: "flex", gap: "12px", marginTop: "24px" }}>
+          <button
+            type="submit"
+            disabled={loading}
+            style={{
+              background: "#2563eb",
+              color: "white",
+              border: "none",
+              borderRadius: "8px",
+              padding: "12px 20px",
+              cursor: "pointer",
+            }}
+          >
+            {loading ? "Saving..." : "Save Appointment"}
+          </button>
+
+          <Link to="/appointments" style={{ padding: "12px 20px" }}>
+            Cancel
+          </Link>
+        </div>
+      </form>
+    </div>
+  );
+}

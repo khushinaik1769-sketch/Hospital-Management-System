@@ -1,0 +1,259 @@
+.doctor-profile-page {
+  min-height: 100vh;
+  padding: 32px;
+  background: #f4f7fc;
+  color: #183153;
+  font-family: Inter, Arial, sans-serif;
+}
+
+.doctor-profile-header {
+  margin-bottom: 28px;
+}
+
+.doctor-profile-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 22px;
+  color: #3478f6;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.doctor-profile-back:hover {
+  color: #164fca;
+}
+
+.doctor-profile-heading h1 {
+  margin: 0 0 8px;
+  color: #183153;
+  font-size: 30px;
+  font-weight: 750;
+}
+
+.doctor-profile-heading p {
+  margin: 0;
+  color: #8091ad;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.doctor-profile-card {
+  max-width: 1050px;
+  overflow: hidden;
+  margin: 0 auto;
+  border: 1px solid #e4ebf5;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 8px 30px rgba(35, 65, 110, 0.06);
+}
+
+.doctor-profile-banner {
+  height: 155px;
+  background: linear-gradient(120deg, #327bf6, #78a8ff);
+}
+
+.doctor-profile-intro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 24px 28px;
+  text-align: center;
+}
+
+.doctor-profile-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100px;
+  height: 100px;
+  margin-top: -50px;
+  border: 5px solid #fff;
+  border-radius: 50%;
+  background: #e1ebff;
+  color: #2866db;
+  font-size: 38px;
+  font-weight: 750;
+  box-shadow: 0 4px 18px rgba(36, 83, 160, 0.12);
+}
+
+.doctor-profile-intro h2 {
+  margin: 16px 0 5px;
+  color: #183153;
+  font-size: 24px;
+  font-weight: 750;
+  overflow-wrap: anywhere;
+}
+
+.doctor-profile-role {
+  margin: 0 0 14px;
+  color: #8091ad;
+  font-size: 14px;
+}
+
+.doctor-profile-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 13px;
+  border: 1px solid #d9e7ff;
+  border-radius: 30px;
+  background: #f0f6ff;
+  color: #2866db;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.doctor-profile-divider {
+  height: 1px;
+  background: #edf1f7;
+}
+
+.doctor-profile-information {
+  padding: 30px;
+}
+
+.doctor-profile-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.doctor-profile-heading-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  border-radius: 12px;
+  background: #edf4ff;
+  color: #3478f6;
+}
+
+.doctor-profile-section-heading h3 {
+  margin: 0 0 5px;
+  color: #183153;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.doctor-profile-section-heading p {
+  margin: 0;
+  color: #8091ad;
+  font-size: 13px;
+}
+
+.doctor-profile-details-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.doctor-profile-detail {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  min-width: 0;
+  padding: 18px;
+  border: 1px solid #e9eef6;
+  border-radius: 13px;
+  background: #fff;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.doctor-profile-detail:hover {
+  transform: translateY(-2px);
+  border-color: #c9dcff;
+}
+
+.doctor-profile-detail-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  border-radius: 11px;
+  background: #f0f5ff;
+  color: #3478f6;
+}
+
+.doctor-profile-detail-content {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+
+.doctor-profile-detail-content span {
+  color: #8091ad;
+  font-size: 12px;
+}
+
+.doctor-profile-detail-content strong {
+  color: #263d5c;
+  font-size: 14px;
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+
+.doctor-profile-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 0 30px 30px;
+  padding: 15px;
+  border: 1px solid #dce9ff;
+  border-radius: 12px;
+  background: #f4f8ff;
+  color: #55729f;
+}
+
+.doctor-profile-note svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: #3478f6;
+}
+
+.doctor-profile-note p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+@media (max-width: 700px) {
+  .doctor-profile-page {
+    padding: 20px 14px;
+  }
+
+  .doctor-profile-heading h1 {
+    font-size: 25px;
+  }
+
+  .doctor-profile-banner {
+    height: 120px;
+  }
+
+  .doctor-profile-avatar {
+    width: 86px;
+    height: 86px;
+    margin-top: -43px;
+    font-size: 32px;
+  }
+
+  .doctor-profile-information {
+    padding: 22px 16px;
+  }
+
+  .doctor-profile-details-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .doctor-profile-note {
+    margin: 0 16px 20px;
+  }
+}

@@ -1,0 +1,127 @@
+/* LOGIN ROLE DROPDOWN */
+
+.login-card .role-input {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.login-card .role-input select {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  padding: 14px 0;
+  color: #334155;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+/* REMOVE EXTRA ROLE HINT */
+
+.login-card .form-hint {
+  display: none;
+}
+
+/* =====================================
+   LOGIN PAGE - REMOVE DOUBLE BORDER
+===================================== */
+
+/* Outer input wrapper - single border */
+.auth-container .login-card .input-with-icon {
+  width: 100% !important;
+  min-height: 54px;
+  display: flex;
+  align-items: center;
+  border: 1px solid #cbd5e1 !important;
+  border-radius: 12px !important;
+  background: #ffffff !important;
+  box-shadow: none !important;
+  padding: 0 15px;
+}
+
+/* Remove inner input border completely */
+.auth-container .login-card .input-with-icon > input {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  border: 0 !important;
+  outline: 0 !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  padding: 14px 0;
+  border-radius: 0 !important;
+}
+
+/* Remove browser focus border */
+.auth-container .login-card .input-with-icon > input:focus {
+  border: 0 !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* Single blue border on focus */
+.auth-container .login-card .input-with-icon:focus-within {
+  border: 1px solid #2563eb !important;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.10) !important;
+}
+
+/* Password eye button */
+.auth-container .login-card .password-toggle {
+  border: none !important;
+  outline: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+
+/* =====================================
+   LOGIN INPUT ICON ALIGNMENT FIX
+===================================== */
+
+.login-card .input-with-icon {
+  display: flex !important;
+  align-items: center !important;
+  gap: 14px !important;
+  padding: 0 15px !important;
+}
+
+/* Email and Lock icons */
+.login-card .input-with-icon > svg {
+  position: static !important;
+  display: block !important;
+  flex-shrink: 0 !important;
+  width: 20px;
+  height: 20px;
+  margin: 0 !important;
+  color: #94a3b8;
+  pointer-events: none;
+}
+
+/* Input text alignment */
+.login-card .input-with-icon > input {
+  flex: 1 !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  padding: 14px 0 !important;
+  margin: 0 !important;
+  text-indent: 0 !important;
+  border: none !important;
+  outline: none !important;
+  background: transparent !important;
+}
+
+/* Password eye icon button */
+.login-card .password-toggle {
+  position: static !important;
+  flex-shrink: 0 !important;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  margin: 0 !important;
+  padding: 5px !important;
+}
+
+/* Remove overlapping icon positioning */
+.login-card .input-with-icon > svg:first-child {
+  transform: none !important;
+}

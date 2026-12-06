@@ -1,0 +1,216 @@
+
+.patient-notifications-page {
+  padding: 28px;
+  min-height: 100vh;
+  background: #f5f7fb;
+  color: #1e293b;
+}
+
+.notification-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.notification-header h1 {
+  font-size: 27px;
+  margin: 0 0 7px;
+}
+
+.notification-header p {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.notification-bell {
+  position: relative;
+  background: #dbeafe;
+  color: #2563eb;
+  padding: 15px;
+  border-radius: 13px;
+}
+
+.notification-bell span {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  background: #ef4444;
+  color: white;
+  font-size: 11px;
+  border-radius: 50%;
+  min-width: 20px;
+  height: 20px;
+  display: grid;
+  place-items: center;
+}
+
+.notification-summary {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+  margin-bottom: 28px;
+}
+
+.notification-summary > div {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+}
+
+.notification-summary span {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.notification-summary h2 {
+  font-size: 27px;
+  margin: 10px 0 0;
+  color: #2563eb;
+}
+
+.notification-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 17px;
+}
+
+.notification-toolbar h2 {
+  font-size: 19px;
+}
+
+.notification-toolbar > div {
+  display: flex;
+  gap: 10px;
+}
+
+.notification-toolbar button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid #cbd5e1;
+  background: white;
+  color: #2563eb;
+  padding: 9px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.notification-toolbar button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.notification-toolbar .notification-clear-btn {
+  color: #dc2626;
+}
+
+.notification-list {
+  display: grid;
+  gap: 13px;
+}
+
+.notification-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: white;
+  padding: 19px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+}
+
+.notification-unread {
+  border-left: 4px solid #2563eb;
+  background: #fafdff;
+}
+
+.notification-item-icon {
+  width: 45px;
+  height: 45px;
+  display: grid;
+  place-items: center;
+  background: #dbeafe;
+  color: #2563eb;
+  border-radius: 11px;
+  flex-shrink: 0;
+}
+
+.notification-item-content {
+  flex: 1;
+}
+
+.notification-item-content h3 {
+  font-size: 15px;
+  margin: 0 0 6px;
+}
+
+.notification-item-content p {
+  font-size: 13px;
+  color: #64748b;
+  margin: 0 0 8px;
+}
+
+.notification-item-content span {
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+.notification-item-actions {
+  display: flex;
+  gap: 9px;
+}
+
+.notification-item-actions button {
+  border: none;
+  background: #f1f5f9;
+  color: #64748b;
+  border-radius: 8px;
+  padding: 9px;
+  cursor: pointer;
+}
+
+.notification-item-actions button:hover {
+  color: #2563eb;
+}
+
+.notification-empty {
+  text-align: center;
+  padding: 55px 20px;
+  background: white;
+  border-radius: 13px;
+  color: #64748b;
+}
+
+.notification-empty h3 {
+  color: #334155;
+}
+
+@media (max-width: 650px) {
+  .patient-notifications-page {
+    padding: 16px;
+  }
+
+  .notification-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .notification-toolbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .notification-item {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .notification-item-actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+}

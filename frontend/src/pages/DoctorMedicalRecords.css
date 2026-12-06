@@ -1,0 +1,234 @@
+.doctor-records-page {
+  min-height: 100vh;
+  padding: 30px;
+  background: #f3f6fb;
+  color: #183153;
+  font-family: Inter, Arial, sans-serif;
+}
+
+.doctor-records-header {
+  margin-bottom: 25px;
+}
+
+.doctor-records-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 22px;
+  color: #3478f6;
+  font-size: 13px;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.doctor-records-header h1 {
+  margin: 0 0 9px;
+  font-size: 30px;
+}
+
+.doctor-records-header > p {
+  margin: 0;
+  color: #8091ad;
+  font-size: 13px;
+}
+
+.doctor-records-card {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 25px;
+  border: 1px solid #e2eaf5;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 5px 20px rgba(34, 66, 110, 0.035);
+}
+
+.doctor-records-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.doctor-records-toolbar h2 {
+  margin: 0 0 7px;
+  font-size: 18px;
+}
+
+.doctor-records-toolbar p {
+  margin: 0;
+  color: #8091ad;
+  font-size: 12px;
+}
+
+.doctor-records-refresh,
+.doctor-records-view {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 10px 13px;
+  border: 1px solid #dfe8f5;
+  border-radius: 10px;
+  background: #fff;
+  color: #3478f6;
+  font-size: 12px;
+  font-weight: 650;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.doctor-records-refresh:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.doctor-records-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  padding: 13px 15px;
+  border: 1px solid #e2eaf5;
+  border-radius: 12px;
+  color: #8091ad;
+}
+
+.doctor-records-search input {
+  width: 100%;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #183153;
+  font: inherit;
+  font-size: 13px;
+}
+
+.doctor-records-patient {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin-top: 13px;
+  padding: 20px;
+  border: 1px solid #e7edf6;
+  border-radius: 14px;
+}
+
+.doctor-records-patient-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 47px;
+  height: 47px;
+  flex-shrink: 0;
+  border-radius: 13px;
+  background: #edf4ff;
+  color: #3478f6;
+}
+
+.doctor-records-patient-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.doctor-records-patient-info h3 {
+  margin: 0 0 8px;
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+
+.doctor-records-patient-info > p {
+  margin: 5px 0;
+  color: #8091ad;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.doctor-records-history {
+  margin-top: 15px;
+  padding: 13px;
+  border-radius: 10px;
+  background: #f7f9fd;
+}
+
+.doctor-records-history strong {
+  font-size: 12px;
+}
+
+.doctor-records-history p {
+  margin: 8px 0 0;
+  color: #70839f;
+  font-size: 12px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.doctor-records-last-visit {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 12px;
+  color: #8091ad;
+  font-size: 11px;
+}
+
+.doctor-records-view {
+  flex-shrink: 0;
+}
+
+.doctor-records-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 220px;
+  padding: 20px;
+  color: #8a9bb5;
+  text-align: center;
+}
+
+.doctor-records-empty p {
+  margin: 0;
+  color: #8091ad;
+  font-size: 14px;
+}
+
+.doctor-records-empty span {
+  color: #9aa9bd;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.doctor-records-error button {
+  padding: 9px 13px;
+  border: 0;
+  border-radius: 9px;
+  background: #3478f6;
+  color: #fff;
+  cursor: pointer;
+}
+
+@media (max-width: 650px) {
+  .doctor-records-page {
+    padding: 18px 12px;
+  }
+
+  .doctor-records-card {
+    padding: 16px;
+  }
+
+  .doctor-records-patient {
+    flex-wrap: wrap;
+    padding: 15px;
+  }
+
+  .doctor-records-patient-info {
+    flex-basis: calc(100% - 65px);
+  }
+
+  .doctor-records-view {
+    margin-left: 62px;
+  }
+}

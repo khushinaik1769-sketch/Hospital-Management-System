@@ -1,0 +1,360 @@
+
+/* =====================================
+   MEDICARE REGISTER PAGE
+===================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+.auth-container {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 35px 18px;
+  background: linear-gradient(135deg, #e8f4ff, #f0fdfa);
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 520px;
+  padding: 38px;
+  background: #ffffff;
+  border: 1px solid #edf2f7;
+  border-radius: 20px;
+  box-shadow: 0 12px 40px rgba(15, 50, 80, 0.12);
+}
+
+.register-card {
+  max-width: 540px;
+}
+
+/* LOGO */
+
+.auth-logo {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.login-logo-icon {
+  width: 70px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 14px;
+  background: linear-gradient(135deg, #2563eb, #4f46e5);
+  color: #ffffff;
+  border-radius: 19px;
+  box-shadow: 0 7px 18px rgba(37, 99, 235, 0.2);
+}
+
+.auth-logo h1 {
+  margin: 0 0 5px;
+  color: #2563eb;
+  font-size: 29px;
+  font-weight: 800;
+  letter-spacing: -0.7px;
+}
+
+.auth-logo p {
+  margin: 0;
+  color: #64748b;
+  font-size: 13px;
+}
+
+/* PAGE HEADING */
+
+.auth-heading {
+  margin-bottom: 25px;
+}
+
+.auth-heading h2 {
+  margin: 0 0 9px;
+  color: #172b4d;
+  font-size: 26px;
+  font-weight: 750;
+}
+
+.auth-heading p {
+  margin: 0;
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* FORM */
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 19px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.form-group label {
+  color: #334155;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+/* INPUT BOX */
+
+.input-with-icon {
+  width: 100%;
+  min-height: 54px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 15px;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 11px;
+  transition: all 0.25s ease;
+}
+
+.input-with-icon:focus-within {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.11);
+}
+
+.input-with-icon > svg {
+  flex-shrink: 0;
+  color: #94a3b8;
+}
+
+/* TEXT INPUT */
+
+.input-with-icon input {
+  flex: 1;
+  min-width: 0;
+  width: 100%;
+  padding: 14px 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #1e293b;
+  font-size: 14px;
+}
+
+.input-with-icon input::placeholder {
+  color: #94a3b8;
+}
+
+/* ROLE DROPDOWN */
+
+.role-input select {
+  flex: 1;
+  min-width: 0;
+  width: 100%;
+  padding: 14px 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #334155;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.role-input select option {
+  color: #1e293b;
+  background: #ffffff;
+}
+
+/* PASSWORD TOGGLE */
+
+.password-toggle {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px;
+  border: none;
+  background: transparent;
+  color: #64748b;
+  cursor: pointer;
+}
+
+.password-toggle:hover {
+  color: #2563eb;
+}
+
+/* HINT */
+
+.form-hint {
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+/* REGISTER BUTTON */
+
+.auth-button {
+  width: 100%;
+  min-height: 53px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 5px;
+  padding: 13px 18px;
+  border: none;
+  border-radius: 11px;
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.auth-button:hover {
+  background: linear-gradient(135deg, #1d4ed8, #1e40af);
+  transform: translateY(-2px);
+  box-shadow: 0 7px 18px rgba(37, 99, 235, 0.2);
+}
+
+.auth-button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* ERROR */
+
+.auth-error-box {
+  margin-bottom: 18px;
+  padding: 12px 15px;
+  background: #fef2f2;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+  border-radius: 9px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* SUCCESS */
+
+.auth-success-box {
+  margin-bottom: 18px;
+  padding: 12px 15px;
+  background: #f0fdf4;
+  color: #15803d;
+  border: 1px solid #bbf7d0;
+  border-radius: 9px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* FOOTER */
+
+.auth-footer {
+  margin-top: 26px;
+  text-align: center;
+}
+
+.auth-footer p {
+  margin: 0;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.auth-footer a {
+  color: #2563eb;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.auth-footer a:hover {
+  text-decoration: underline;
+}
+
+.auth-footer .back-home {
+  margin-top: 13px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+  .auth-container {
+    padding: 18px 12px;
+    align-items: flex-start;
+  }
+
+  .auth-card {
+    padding: 27px 20px;
+    border-radius: 15px;
+  }
+
+  .auth-logo h1 {
+    font-size: 25px;
+  }
+
+  .auth-heading h2 {
+    font-size: 23px;
+  }
+
+  .auth-form {
+    gap: 17px;
+  }
+
+  .input-with-icon {
+    min-height: 51px;
+  }
+}
+
+/* FIX DOUBLE BORDER - REGISTER PAGE */
+
+.register-card .input-with-icon {
+  width: 100%;
+  border: 1px solid #cbd5e1 !important;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: none;
+}
+
+.register-card .input-with-icon input,
+.register-card .input-with-icon select {
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  background: transparent !important;
+}
+
+.register-card .input-with-icon:focus-within {
+  border: 1px solid #2563eb !important;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.10) !important;
+}
+
+/* REGISTER ROLE DROPDOWN */
+
+.register-card .role-input {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.register-card .role-input select {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  padding: 14px 0;
+  color: #334155;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+/* REMOVE ROLE HINT LINE */
+
+.register-card .form-hint {
+  display: none;
+}

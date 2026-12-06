@@ -1,0 +1,203 @@
+
+.patient-departments-page {
+  padding: 28px;
+  min-height: 100vh;
+  background: #f7f9fc;
+}
+
+.pd-page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 26px;
+}
+
+.pd-page-header h1 {
+  margin: 0 0 8px;
+  color: #172554;
+  font-size: 28px;
+}
+
+.pd-page-header p {
+  margin: 0;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.pd-refresh-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  border-radius: 8px;
+  padding: 11px 16px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
+.pd-refresh-btn:hover {
+  background: #1d4ed8;
+}
+
+.pd-search-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 480px;
+  padding: 12px 15px;
+  margin-bottom: 22px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  color: #64748b;
+}
+
+.pd-search-box input {
+  width: 100%;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  color: #1e293b;
+}
+
+.pd-results-count {
+  margin-bottom: 18px;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.pd-department-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.pd-department-card {
+  display: flex;
+  gap: 16px;
+  padding: 22px;
+  background: white;
+  border: 1px solid #e5eaf2;
+  border-radius: 13px;
+  box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.pd-department-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 22px rgba(15, 23, 42, 0.09);
+}
+
+.pd-card-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 52px;
+  height: 52px;
+  color: #2563eb;
+  background: #eff6ff;
+  border-radius: 12px;
+}
+
+.pd-card-content {
+  min-width: 0;
+}
+
+.pd-card-content h3 {
+  margin: 2px 0 9px;
+  color: #1e293b;
+  font-size: 18px;
+}
+
+.pd-description {
+  margin: 0 0 16px;
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.pd-detail {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-bottom: 10px;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.pd-detail svg {
+  flex-shrink: 0;
+  color: #2563eb;
+}
+
+.pd-status {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 5px 11px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.pd-status.active {
+  color: #15803d;
+  background: #dcfce7;
+}
+
+.pd-status.inactive {
+  color: #b91c1c;
+  background: #fee2e2;
+}
+
+.pd-message,
+.pd-empty,
+.pd-error {
+  padding: 35px 20px;
+  text-align: center;
+  color: #64748b;
+  background: white;
+  border-radius: 12px;
+}
+
+.pd-empty svg {
+  color: #94a3b8;
+}
+
+.pd-empty h3 {
+  color: #1e293b;
+}
+
+.pd-error {
+  color: #b91c1c;
+}
+
+.pd-error button {
+  padding: 9px 16px;
+  border: none;
+  border-radius: 7px;
+  color: white;
+  background: #dc2626;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  .patient-departments-page {
+    padding: 16px;
+  }
+
+  .pd-page-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .pd-page-header h1 {
+    font-size: 23px;
+  }
+
+  .pd-department-grid {
+    grid-template-columns: 1fr;
+  }
+}
